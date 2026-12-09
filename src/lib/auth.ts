@@ -23,11 +23,19 @@ export const auth = betterAuth({
       clientId: env.SPOTIFY_CLIENT_ID,
       clientSecret: env.SPOTIFY_CLIENT_SECRET,
       scope: [
+        "user-read-email",
         "playlist-read-private",
         "playlist-read-collaborative",
         "playlist-modify-public",
         "playlist-modify-private",
       ],
+      mapProfileToUser(profile) {
+        if (profile.email) return {};
+
+        return {
+          email: `spotify-${profile.id}@users.noreply.spotify.invalid`,
+        };
+      },
     },
   },
 });

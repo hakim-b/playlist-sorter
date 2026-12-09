@@ -10,13 +10,13 @@
     "format": "biome format --write"
   },
   "dependencies": {
-    "@better-auth/drizzle-adapter": "^1.7.29",
-    "@heroui/react": "^3.2.8",
-    "@heroui/styles": "^3.2.8",
+    "@better-auth/drizzle-adapter": "^1.7.30",
+    "@heroui/react": "^3.2.9",
+    "@heroui/styles": "^3.2.9",
     "@neondatabase/serverless": "^1.2.2",
     "@t3-oss/env-nextjs": "^0.13.11",
-    "@tanstack/react-virtual": "^3.14.29",
-    "better-auth": "^1.7.29",
+    "@tanstack/react-virtual": "^3.14.32",
+    "better-auth": "^1.7.30",
     "dotenv": "^17.4.2",
     "drizzle-orm": "^1.0.0-rc.5-ab785fc",
     "next": "16.3.3",
